@@ -1,0 +1,62 @@
+{
+  "posts": [
+    {
+      "id": "seed-morning",
+      "authorId": "seed-lin",
+      "authorName": "林一",
+      "authorAvatar": "assets/avatar-lin.svg",
+      "title": "今天的光刚好落在餐桌上",
+      "content": "给自己做了热拿铁和牛角包，出门前慢下来十分钟，心情真的会变柔软。",
+      "topic": "早餐慢慢吃",
+      "mediaUrl": "assets/morning-cafe.svg",
+      "mediaType": "image",
+      "createdAt": "2026-05-31T02:12:00.000Z",
+      "likes": ["seed-nan", "seed-qiu", "seed-mu"],
+      "comments": [
+        {
+          "id": "comment-1",
+          "authorId": "seed-nan",
+          "authorName": "南栀",
+          "content": "光线太舒服了。",
+          "createdAt": "2026-05-31T02:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "seed-plant",
+      "authorId": "seed-nan",
+      "authorName": "南栀",
+      "authorAvatar": "assets/avatar-nan.svg",
+      "title": "把周末写进手账",
+      "content": "没有大事发生，但绿植长出了新叶子。",
+      "topic": "今日心情",
+      "mediaUrl": "assets/window-plant.svg",
+      "mediaType": "image",
+      "createdAt": "2026-05-31T01:52:00.000Z",
+      "likes": ["seed-lin"],
+      "comments": []
+    },
+    {
+      "id": "seed-walk",
+      "authorId": "seed-qiu",
+      "authorName": "秋白",
+      "authorAvatar": "assets/avatar-qiu.svg",
+      "title": "下班路上的 16 秒风",
+      "content": "路过花店，风里有一点橙子味。",
+      "topic": "散步影像",
+      "mediaUrl": "assets/evening-walk.svg",
+      "mediaType": "image",
+      "createdAt": "2026-05-31T00:58:00.000Z",
+      "likes": ["seed-lin", "seed-nan"],
+      "comments": [
+        {
+          "id": "comment-2",
+          "authorId": "seed-mu",
+          "authorName": "牧云",
+          "content": "这个标题好有画面。",
+          "createdAt": "2026-05-31T01:08:00.000Z"
+        }
+      ]
+    }
+  ]
+}

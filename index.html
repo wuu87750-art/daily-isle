@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>日常屿 - 分享生活的清新社区</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#" aria-label="日常屿首页">
+          <span class="brand-mark">屿</span>
+          <span>
+            <strong>日常屿</strong>
+            <small>Daily Isle</small>
+          </span>
+        </a>
+
+        <nav class="nav-list" aria-label="主导航">
+          <a class="active" href="#">
+            <span aria-hidden="true">⌂</span>
+            首页
+          </a>
+          <a href="#">
+            <span aria-hidden="true">#</span>
+            话题
+          </a>
+          <a href="#">
+            <span aria-hidden="true">◎</span>
+            发现
+          </a>
+          <a href="#">
+            <span aria-hidden="true">♡</span>
+            收藏
+          </a>
+          <a href="#">
+            <span aria-hidden="true">☻</span>
+            我的
+          </a>
+        </nav>
+
+        <button class="publish-button" type="button">发布日常</button>
+
+        <section class="mini-profile" aria-label="当前用户">
+          <img src="assets/avatar-me.svg" alt="阿禾头像" />
+          <div>
+            <strong id="profileName">阿禾</strong>
+            <span id="profileStatus">正在连接社区</span>
+          </div>
+        </section>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">今天也值得被记下来</p>
+            <h1>分享你的日常，也遇见别人的生活。</h1>
+          </div>
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input type="search" placeholder="搜索早餐、旅行、心情、穿搭" />
+          </label>
+        </header>
+
+        <section class="composer" aria-label="发布动态">
+          <div class="composer-input">
+            <img src="assets/avatar-me.svg" alt="阿禾头像" />
+            <button type="button" id="openComposer">今天想分享什么？</button>
+          </div>
+          <div class="composer-actions" aria-label="发布类型">
+            <button type="button" data-type="photo">
+              <span aria-hidden="true">▧</span>
+              照片
+            </button>
+            <button type="button" data-type="video">
+              <span aria-hidden="true">▶</span>
+              视频
+            </button>
+            <button type="button" data-type="text">
+              <span aria-hidden="true">✎</span>
+              文字
+            </button>
+          </div>
+        </section>
+
+        <section class="feed-toolbar" aria-label="内容筛选">
+          <div class="segment-control">
+            <button class="selected" type="button" data-filter="all">全部</button>
+            <button type="button" data-filter="media">照片视频</button>
+            <button type="button" data-filter="text">文字</button>
+          </div>
+          <button class="soft-button" type="button" id="refreshFeed">刷新</button>
+        </section>
+
+        <section class="feed-grid" id="feedGrid" aria-label="日常动态">
+          <article class="post-card loading-card">
+            <div class="post-body">
+              <h2>正在加载日常...</h2>
+              <p>连接服务器后，这里会出现大家发布的文字、照片和视频。</p>
+            </div>
+          </article>
+        </section>
+      </main>
+
+      <aside class="right-panel">
+        <section class="panel-section">
+          <div class="section-title">
+            <h2>今日话题</h2>
+            <a href="#">全部</a>
+          </div>
+          <div class="topic-list" id="topicList">
+            <a href="#"><span>#随手记录</span><strong>0</strong></a>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <div class="section-title">
+            <h2>正在互动</h2>
+          </div>
+          <div class="activity-list" id="activityList">
+            <p>发布或评论后，最新互动会出现在这里。</p>
+          </div>
+        </section>
+
+        <section class="panel-section checkin-card">
+          <span>心情打卡</span>
+          <strong>今天是轻盈的</strong>
+          <input type="range" min="1" max="5" value="4" aria-label="今日心情指数" />
+        </section>
+      </aside>
+    </div>
+
+    <div class="modal" id="composerModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close></div>
+      <form class="modal-panel" id="postForm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-header">
+          <h2 id="modalTitle">发布日常</h2>
+          <button type="button" class="icon-button" data-close aria-label="关闭">×</button>
+        </div>
+        <label class="field-label">
+          昵称
+          <input name="authorName" maxlength="24" placeholder="朋友" />
+        </label>
+        <label class="field-label">
+          标题
+          <input name="title" maxlength="80" placeholder="给这条日常起个名字" />
+        </label>
+        <textarea name="content" placeholder="记录一件小事、一张照片背后的心情，或者一段视频的故事。"></textarea>
+        <label class="field-label">
+          话题
+          <input name="topic" maxlength="24" placeholder="例如 今日心情" />
+        </label>
+        <input class="file-input" id="mediaFile" name="media" type="file" accept="image/*,video/*" />
+        <div class="upload-row">
+          <label class="upload-button" for="mediaFile">添加照片或视频</label>
+          <span id="fileName">未选择文件</span>
+        </div>
+        <div class="modal-footer">
+          <label>
+            <input type="checkbox" checked />
+            公开发布
+          </label>
+          <button class="publish-button" type="submit">发布</button>
+        </div>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

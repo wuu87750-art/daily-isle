@@ -1,0 +1,8 @@
+node_modules/
+.git-local/
+.tools/
+.tmp-smoke/
+server.out.log
+server.err.log
+uploads/*
+!uploads/.gitkeep

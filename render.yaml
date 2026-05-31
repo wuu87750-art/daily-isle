@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: daily-isle
+    runtime: docker
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATA_FILE
+        value: /app/data/data.json
+      - key: UPLOAD_DIR
+        value: /app/data/uploads
+    disk:
+      name: daily-isle-data
+      mountPath: /app/data
+      sizeGB: 1

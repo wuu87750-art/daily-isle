@@ -1,0 +1,11 @@
+{
+  "name": "daily-isle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny daily sharing community with posts, media uploads, likes, and comments.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/smoke-test.js",
+    "check:deploy": "node scripts/readiness-check.js"
+  }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="阳光下的咖啡和早餐">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#F9E6C8"/>
+      <stop offset="1" stop-color="#CFE1CE"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values=".18"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+  <rect width="900" height="560" fill="url(#bg)"/>
+  <path d="M0 120C160 80 246 150 380 100s250-76 520 22v438H0z" fill="#FFF8EA" opacity=".52"/>
+  <ellipse cx="595" cy="310" rx="150" ry="82" fill="#F4EEE1"/>
+  <circle cx="575" cy="288" r="72" fill="#FFFDF8"/>
+  <circle cx="575" cy="288" r="52" fill="#8F6048"/>
+  <circle cx="575" cy="288" r="38" fill="#B98160"/>
+  <path d="M650 278c52-8 70 48 19 62" fill="none" stroke="#FFFDF8" stroke-width="20" stroke-linecap="round"/>
+  <path d="M220 335c62-94 160-81 192 8-67 42-140 36-192-8z" fill="#D7A847"/>
+  <path d="M258 322c42-42 90-45 122-4" fill="none" stroke="#B96D3F" stroke-width="11" stroke-linecap="round"/>
+  <rect x="98" y="110" width="230" height="28" rx="14" fill="#fff" opacity=".58"/>
+  <rect x="640" y="90" width="160" height="24" rx="12" fill="#fff" opacity=".48"/>
+  <g filter="url(#grain)" opacity=".16">
+    <rect width="900" height="560" fill="#23312B"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" role="img" aria-label="傍晚散步的街角">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#86AEB5"/>
+      <stop offset=".58" stop-color="#F0C89A"/>
+      <stop offset="1" stop-color="#F6F4ED"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="520" fill="url(#sky)"/>
+  <circle cx="548" cy="118" r="54" fill="#FCE5A3" opacity=".9"/>
+  <path d="M0 326c112-38 180-20 260-58 102-48 194-45 440 24v228H0z" fill="#E9E1D0"/>
+  <rect x="74" y="164" width="128" height="230" rx="8" fill="#FFFDF8"/>
+  <rect x="104" y="194" width="34" height="48" rx="4" fill="#86AEB5"/>
+  <rect x="148" y="194" width="34" height="48" rx="4" fill="#86AEB5"/>
+  <rect x="104" y="258" width="78" height="106" rx="4" fill="#D97864"/>
+  <rect x="456" y="202" width="154" height="206" rx="8" fill="#6A9F7B"/>
+  <rect x="486" y="230" width="92" height="64" rx="6" fill="#FFF8EA"/>
+  <path d="M0 408h700v112H0z" fill="#496D62"/>
+  <path d="M82 456c120 25 238 24 350 0s172-24 268 0" stroke="#FFF8EA" stroke-width="10" stroke-linecap="round" opacity=".7" fill="none"/>
+  <circle cx="332" cy="366" r="18" fill="#23312B"/>
+  <path d="M332 385v54m0-30l-28 28m28-28l30 27" stroke="#23312B" stroke-width="10" stroke-linecap="round"/>
+</svg>

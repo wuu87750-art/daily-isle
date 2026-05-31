@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" role="img" aria-label="窗边绿植和手账">
+  <rect width="700" height="520" fill="#EEF5EF"/>
+  <rect x="62" y="48" width="576" height="250" rx="18" fill="#FFFDF8"/>
+  <path d="M92 78h516v190H92z" fill="#BFD8DD"/>
+  <path d="M92 202c108-54 178-26 264-62 88-37 160-37 252 15v113H92z" fill="#FFF8EA" opacity=".8"/>
+  <rect x="70" y="312" width="560" height="42" rx="21" fill="#D8CAB2"/>
+  <path d="M288 354h124l-18 92h-88z" fill="#D97864"/>
+  <path d="M350 358c-4-72-10-120-55-162" stroke="#32634E" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M352 356c18-80 50-126 108-158" stroke="#32634E" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <ellipse cx="284" cy="205" rx="34" ry="68" transform="rotate(-36 284 205)" fill="#6A9F7B"/>
+  <ellipse cx="463" cy="204" rx="34" ry="68" transform="rotate(42 463 204)" fill="#6A9F7B"/>
+  <ellipse cx="392" cy="171" rx="32" ry="62" transform="rotate(18 392 171)" fill="#86AEB5"/>
+  <rect x="94" y="360" width="180" height="98" rx="12" fill="#FFFDF8"/>
+  <path d="M116 390h132M116 418h106" stroke="#D7A847" stroke-width="8" stroke-linecap="round"/>
+</svg>
